@@ -10,21 +10,25 @@
 <script src="theme.js"></script>
 <script src="content.js" defer></script>
 <script src="site.js" defer></script>
+<script src="landscape.js" defer></script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header wrap"><a class="brand" href="index.html" data-site-name>Owen</a>
+<header class="site-header wrap"><a class="brand" href="index.html" data-site-name>Owen Yu</a>
 <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="portfolio.html">Work</a><a href="learning.html">Resources</a><a href="about.html">About</a></nav><button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
 <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
 <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
 </button></header>
 <main class="wrap" id="main">
-<h1 data-site-name>Owen</h1>
-<p data-intro>Welcome to my personal website.</p>
-<section><h2><a href="portfolio.html">Work</a></h2><div data-list="work"><p class="muted">No work published yet.</p></div></section>
-<section><h2><a href="learning.html">Resources</a></h2><div data-list="resources"><p class="muted">No resources published yet.</p></div></section>
+<div class="hero"><div class="copy">
+<h1 data-site-name>Owen Yu</h1>
+<p data-intro>Welcome to my personal website.</p></div>
+<canvas id="landscape" width="1200" height="720" aria-hidden="true"></canvas>
+</div>
+<section><h2><a href="portfolio.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5h7l2 2h9v11H3z M3 10.5h18"/></svg>Work<span aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a></h2><div data-list="work"><p class="muted">Projects and academic writing</p></div></section>
+<section><h2><a href="learning.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Resources<span aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a></h2><div data-list="resources"><p class="muted">Notes and study materials</p></div></section>
 </main>
-<footer class="wrap"><span data-site-name>Owen</span></footer>
+<footer class="wrap"><span>© <span data-site-name>Owen Yu</span></span><a href="https://github.com/oyu0-lab">GitHub <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></footer>
 </body>
 </html>
